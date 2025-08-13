@@ -1,0 +1,117 @@
+* {
+    font-family: "Roboto", sans-serif;
+    box-sizing: border-box;
+}
+
+button {
+    font-family: inherit;
+}
+
+html, body, .mainContainer {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+}
+
+#dialog {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.5);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+}
+
+.dialogContainer {
+    background-color: #1d1d1d;
+    height: 100%;
+    width: 100%;
+    max-width: 500px;
+    max-height: 250px;
+    border: solid 2px #696969;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.dialogContainer .buttonOptions {
+    width: 100%;
+    margin-top: auto;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.mainContainer {
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    height: 50px;
+    width: 100%;
+    background: #4287f5;
+}
+
+.appContainer {
+    flex-grow: 1;
+    background: #315ea5;
+}
+
+.okBtn, .cancelBtn, #dangerousbutton {
+    display: flex;
+    align-items: center;
+    padding: 6px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#dangerousbutton {
+    border: solid 2px #CA0B00;
+    background-color: #F32013;
+    color: #ffffff;
+}
+
+#dangerousbutton:hover {
+    border-color: #F32013;
+}
+
+#dangerousbutton:hover:active {
+    border-color: #ff5e48;
+}
+
+.okBtn {
+    border: solid 2px #7085aa;
+    background-color: #8095bb;
+    color: #ffffff;
+}
+
+.okBtn:hover {
+    border-color: #8095bb;
+}
+
+.okBtn:hover:active {
+    border-color: #9bb3dd;
+}
+
+.cancelBtn {
+    border: solid 2px #26236b;
+    background-color: #1c1d54;
+    color: #ffffff;
+}
+
+.cancelBtn:hover {
+    border-color: #1c1d54;
+}
+
+.cancelBtn:hover:active {
+    border-color: #413c99;
+}

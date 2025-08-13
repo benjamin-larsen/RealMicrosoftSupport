@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Oppgave 1 - GET Academy Emne 1</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script>
+
+        <!-- Material Icons -->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=bomb,cancel,check" />
+
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="mainContainer">
+            <div class="navbar"></div>
+            <div class="appContainer">
+                <h1 style="margin: 12px 0; color: #fff; text-align: center;">Velkommen til min nettside</h1>
+                <button id="dangerousbutton" style="margin: 0 auto;">
+                    <span class="material-symbols-outlined" style="margin-right: 10px">bomb</span>
+                    Do Not Press!
+                </button>
+            </div>
+        </div>
+        <div id="dialog" style="display: none;">
+            <div class="dialogContainer">
+                <div id="title" style="text-align: center; color: #fff; font-size: 20px; text-wrap: nowrap; overflow: hidden; text-overflow: ellipsis;">{ Name }</div>
+                <div id="content" style="text-align: center; color: #fff; font-size: 16px; margin: 16px 0;">{ Content }</div>
+                <div class="buttonOptions">
+                    <button class="okBtn">
+                        <span class="material-symbols-outlined" style="margin-right: 10px">check</span>
+                        Yes
+                    </button>
+                    <button class="cancelBtn">
+                        <span class="material-symbols-outlined" style="margin-right: 10px">cancel</span>
+                        No
+                    </button>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
